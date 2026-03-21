@@ -27,3 +27,4 @@ Follow conventional commit format:
 - docs: documentation changes
 - test: adding tests
 - refactor: code refactoring
+## Review Checklist\n\n- [ ] Code follows project conventions\n- [ ] Tests added/updated\n- [ ] Documentation updated
