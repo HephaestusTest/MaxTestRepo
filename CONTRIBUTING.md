@@ -28,3 +28,11 @@ Follow conventional commit format:
 - test: adding tests
 - refactor: code refactoring
 ## Review Checklist\n\n- [ ] Code follows project conventions\n- [ ] Tests added/updated\n- [ ] Documentation updated
+
+## Testing Guidelines
+
+Please include a test plan in your pull requests:
+1. Describe what you tested
+2. Include steps to reproduce
+3. Note any edge cases considered
+
