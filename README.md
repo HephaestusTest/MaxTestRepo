@@ -62,4 +62,4 @@ typst compile main.typ report.pdf
 
 - [Typst Documentation](https://typst.app/docs/)
 - [Typst Guide for LaTeX Users](https://typst.app/docs/guides/guide-for-latex-users/)
-- [Typst VS Code Extension (inofficial)](https://marketplace.visualstudio.com/items?itemName=nvarner.typst-lsp)
+- [Typst VS Code Extension (inofficial)](https://marketplace.visualstudio.com/items?itemName=nvarner.typst-lsp)# Sync observability test change
